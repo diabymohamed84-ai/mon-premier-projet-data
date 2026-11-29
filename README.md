@@ -12,6 +12,7 @@ Analyser des données (ex: données météorologiques) à l'aide de scripts Pyth
 
 ## 📈 Tableau de bord Looker Studio
 > *(Le lien vers mon tableau de bord interactif sera ajouté ici)*
-
+## Tableau de bord interactif
+[Voir le rapport météo sur Looker Studio](https://datastudio.google.com/s/oEpPwB_30sM)
 ---
 *Projet réalisé dans le cadre de mon auto-formation aux métiers de la Data.*
