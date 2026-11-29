@@ -32,5 +32,14 @@ Un projet complet de Data Analysis et Data Engineering démontrant le nettoyage 
 ---
 
 ## 🏗️ Architecture du projet
----
+---[Données brutes (CSV)]
+│
+▼
+[Google Colab / Python (Pandas)] ── (Nettoyage & Filtrage)
+│
+▼
+[Données nettoyées (meteo_propre.csv)]
+│
+▼
+[Google Looker Studio] ── (Visualisation & KPI)
 *Projet réalisé dans le cadre de mon auto-formation aux métiers de la Data.*
