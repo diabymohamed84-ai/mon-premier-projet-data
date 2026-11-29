@@ -12,7 +12,25 @@ Analyser des données (ex: données météorologiques) à l'aide de scripts Pyth
 
 ## 📈 Tableau de bord Looker Studio
 > *[Voir le rapport météo sur Looker Studio](https://datastudio.google.com/s/oEpPwB_30sM)*
-## Tableau de bord interactif
 
+## Tableau de bord interactif
+# 🌤️ Pipeline & Dashboard Météo (France)
+
+Un projet complet de Data Analysis et Data Engineering démontrant le nettoyage de données météo brutes via Python/Pandas et leur restitution sous forme de tableau de bord interactif dans Looker Studio.
+
+👉 **[Consulter le tableau de bord Looker Studio](COLLEZ_VOTRE_LIEN_LOOKER_STUDIO_ICI)**
+
+---
+
+## 📌 Sommaire
+- [Architecture du projet](#-architecture-du-projet)
+- [Technologies utilisées](#-technologies-utilisées)
+- [Fonctionnalités et pipeline](#-fonctionnalités-et-pipeline)
+- [Structure du dépôt](#-structure-du-dépôt)
+- [Comment reproduire le projet](#-comment-reproduire-le-projet)
+
+---
+
+## 🏗️ Architecture du projet
 ---
 *Projet réalisé dans le cadre de mon auto-formation aux métiers de la Data.*
